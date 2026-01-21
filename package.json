@@ -1,0 +1,20 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@hdevplus/connector-nuxt3": "^0.1.13",
+    "dotenv": "^17.2.3",
+    "h3": "^2.0.1-rc.11",
+    "nuxt": "^3.20.2",
+    "vue": "^3.5.27",
+    "vue-router": "^4.6.4"
+  }
+}
